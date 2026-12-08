@@ -22,7 +22,7 @@ pipeline {
     stages {
         stage('🚀 Checkout Code') {
             steps {
-                git url: 'https://github.com/trantiendt9/vue-nodejs-youtube-clone.git',
+                git url: 'https://github.com/lightnguyen/vue-nodejs-youtube-clone',
                     branch: 'master',
                     credentialsId: 'github-to-jenkins'
             }
@@ -31,7 +31,7 @@ pipeline {
             steps {
                 sh '''
                     echo "NODE_ENV=production" > .env.production.local
-                    echo "VUE_APP_URL=https://tvtien-cicd-youtube.do2606.click" >> .env.production.local
+                    echo "VUE_APP_URL=https://quang-cicd-youtube.do2606.click" >> .env.production.local
                     echo "VUE_APP_TITLE=My App Production" >> .env.production.local
                 '''
             }
